@@ -1,0 +1,230 @@
+{
+  "rules": {
+    "107863835784623635255616198332110205761220075739979274844350043866279806926374:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "110412098536086417099888969550192569202555275019369247543157333124738131794588:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "14740442883077099992379367752102350120229108708600180270137204440136940440413:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "14909235397015548746047683554861802693624919470369955049457627917349220086678:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "1626182374709232167907168616126625968959634718101234029008605067345753997994:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "26980485575083142228760970103597814611215715497201714772248335624138069526710:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "27354833697309669453246392027005144472208744422039161401494388699474012522014:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "34360537219635698820620293288993411446141644792239104521940674213621503001859:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "37495325357918287273187323514472949376059921759093963458698678921866191536240:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "38735006739369309493471610531985558641502650547395449573846704289562777224237:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "39517021920293152222524186147568695184624778915403152429717702762010139164042:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "3997987528905423471882852273372774232877955806474070910982486726709467591030:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "41085982734133893425480986976155891124277741544211592922625894244762335811811:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "41148016311945307370213331068587147425828186939644051825949817662759304168470:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "46103737708561335053733030282490946518240996926219905326861581359764502710480:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "59496687584688396882742511091443663972991507332801584823076350914215216126816:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "60281679513104750266787511060375186563692272524838296751612475989829028301003:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "61607452926602748451351273627552475397962122608983677728909176349994733013577:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "686040617731281693803284343360536557743335763876017627582440927273747084529:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "69137735505128646282150775782472477397595326318817855530203716945648483950187:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "72220275506678450969159305634342234175065572157271850354771747440869129358299:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "81248634727649318467591272713257103445008070657417302817553476645084401512017:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "83294848672961651464760282840771423480002233897657824743046121950089432146760:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "91645962122503305218732711183910334753990758479305245906546305532006849208269:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    },
+    "9650033835145840796230497967108765743187768023134798213933657692084079806012:BUY": {
+      "coarse_allow_top_of_book": false,
+      "coarse_min_candidate_levels": 1,
+      "coarse_tick_offset_from_mid": 2,
+      "fine_safe_band_max": 0.9,
+      "fine_safe_band_min": 0.1,
+      "fine_target_band_ratio": 0.5,
+      "tick_regime": "coarse"
+    }
+  },
+  "version": 1
+}
